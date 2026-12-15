@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#a855f7"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<style>.l{stroke-dasharray:8 10;animation:f 3s linear infinite}@keyframes f{to{stroke-dashoffset:-72}}@media(prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<rect width="600" height="180" rx="14" fill="#000"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle"><text x="300" y="78" font-size="46" font-weight="700" fill="url(#g)">Nikhil Ajmera</text>
+<text x="300" y="116" font-size="18" fill="#e6edf3">AI/ML Engineer | Python Developer</text><text x="300" y="140" font-size="18" fill="#e6edf3">Generative AI Enthusiast</text></g>
+<path class="l" d="M60 162H540" stroke="url(#g)" stroke-width="3" fill="none"/><path class="l" d="M60 20H540" stroke="#3b82f6" stroke-width="2" fill="none"/>
+</svg>
