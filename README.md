@@ -97,7 +97,7 @@ Cleans a small sample sales dataset and explores revenue by city and month.
 ## Recent activity
 
 <!--ACTIVITY:START-->
-Updates after the first workflow run.
+No recent public activity.
 <!--ACTIVITY:END-->
 
 ## Connect
